@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иван Фаев | Веб-разработчик & Дизайнер</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="glow-wrapper">
+        <div id="ambient-glow"></div>
+    </div>
+
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">FAEV <span>/</span> DESIGN</a>
+
+            <div class="nav-right" id="navRight">
+                <nav class="nav-links">
+                    <a href="#about" class="nav-link">Обо мне</a>
+                    <a href="#cases" class="nav-link">Портфолио</a>
+                    <a href="#services" class="nav-link">Услуги</a>
+                </nav>
+            </div>
+
+            <button class="burger" id="burgerMenu" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero fade-up">
+            <div class="status-badge">
+                <span class="pulse-dot"></span>
+                Доступен для проектов на 2026 год
+            </div>
+
+            <h1>
+                <span class="gradient-text">Креативный веб-дизайн</span><br>
+                и frontend-разработка
+            </h1>
+
+            <p class="hero-subtitle">Создаю сайты, которые работают и впечатляют.<br>Проектирование чистых интерфейсов, качественный код, плавная анимация.</p>
+
+            <div class="hero-actions">
+                <a href="#cases" class="btn btn-primary">Смотреть работы</a>
+                <button class="btn btn-secondary" onclick="openQuiz()">Обсудить проект</button>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding fade-up">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Обо мне</h2>
+                    <p>Привет, я <strong>Иван Фаев</strong>. Специализируюсь на продуманном веб-дизайне и вёрстке, проектирую интуитивно понятные и чистые интерфейсы.</p>
+                    <p>Я не только собираю нестандартные проекты на Тильде, включая сложные анимации (Zero Block, CSS/JS), но и разрабатываю сайты с помощью веб-кодинга. Макеты отрисовываю индивидуально в Figma под конкретные задачи бизнеса.</p>
+                    <p>Живу постоянно в разных странах — это дает не просто визуальную насмотренность, а непрерывный поиск новых нестандартных решений.</p>
+
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number-wrapper">
+                                <span class="counter" data-target="5">0</span>+
+                            </div>
+                            лет опыта
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number-wrapper">
+                                <span class="counter" data-target="100">0</span>+
+                            </div>
+                            проектов
+                        </div>
+                    </div>
+                </div>
+                <div class="about-photo-wrapper">
+                    <!-- Загруженное личное фото из Dropbox с raw=1 -->
+                    <img src="https://www.dropbox.com/scl/fi/ctwwjvacy6iu6288y6rds/20250217-432A5264.jpg?rlkey=u8m1dyhn5lodkg0awp6b0udlf&st=ldxqjuw9&raw=1" alt="Иван Фаев" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </section>
+
+        <section id="cases" class="section-padding fade-up">
+            <h2>Избранные работы</h2>
+            <div class="cases-grid">
+
+                <a href="https://prodesign-buro.ru" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/tp9qlbtrwppuaoj9i4j0i/2026-09-26-19.21.40.png?rlkey=998l0tuufvuaya40dp208szaq&st=xfsciasc&raw=1" alt="ПРО.Дизайн Бюро" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>ПРО.Дизайн Бюро</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="http://distrclean.ru" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/cvu4tq273qv325681knl9/2026-09-26-19.21.25.png?rlkey=gehdb159dsex6f4xbpv9fy1wb&st=o12si4ry&raw=1" alt="ООО «Дистрклин»" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>ООО «Дистрклин»</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="https://rakovar64.ru" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/mogov3pak4ys327gajzwt/2026-09-26-19.21.03.png?rlkey=9slt75lle9ome35rotc4828nv&st=bwsrhh63&raw=1" alt="Rakovar64" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>Rakovar64</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="https://авенюбэнд.рф" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/mhlt4qg92qzht1rdfm0w0/2026-09-26-19.20.39.png?rlkey=6wpenif3r0br5q3m2hh4s1pbz&st=mp3np2z6&raw=1" alt="AVENUE BAND" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>AVENUE BAND</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="http://kravchenkoa.ru" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/z16z6fofe71gv1yj6wvf9/2026-09-26-19.19.46.png?rlkey=sa0uztfsrqrtrw2e7okcex93w&st=2mtnf6b7&raw=1" alt="Kravchenko A." class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>Kravchenko A.</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="https://legallionsgroup.ru" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/byqubwg9vwi9vjvrest50/2026-09-26-19.19.16.png?rlkey=y6pwp17bdkvle6ut9dq9r3wm8&st=oazeefa9&raw=1" alt="Юридическая группа «ЛЬВЫ»" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>Юр. группа «ЛЬВЫ»</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="https://shapesbygaia.com" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/rerzsokjuyuwlinjeryg3/2026-09-26-19.18.49.png?rlkey=6fdo7kl7fqgpdvaez5k75cl25&st=9ij064vc&raw=1" alt="Shapes by Gaia" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>Shapes by Gaia</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="https://ronix-jewelry.ru" target="_blank" class="case-card">
+                    <div class="case-img-container">
+                        <img src="https://www.dropbox.com/scl/fi/gimr1zvi03nkb0qmzf1cc/2026-09-26-19.18.26.png?rlkey=9nj6bv3r44jksfu5vvb8rvbpn&st=2wgy3ypq&raw=1" alt="Ronix Jewelry" class="project-img">
+                    </div>
+                    <div class="case-info">
+                        <h3>Ronix Jewelry</h3>
+                        <span class="case-link">
+                            Смотреть
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 11L11 1M11 1H3.5M11 1V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="services" class="section-padding fade-up">
+            <h2>Форматы работы</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>UI/UX Дизайн</h3>
+                    <div class="service-price">от $200</div>
+                    <ul>
+                        <li>Проектирование логики</li>
+                        <li>Индивидуальный дизайн в Figma</li>
+                        <li>Десктоп и мобильная версии</li>
+                        <li>Подготовка макетов к вёрстке</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>Вёрстка на Tilda / Кодинг</h3>
+                    <div class="service-price">от $350</div>
+                    <ul>
+                        <li>Перенос дизайна на платформу</li>
+                        <li>Сложная анимация (Zero Block)</li>
+                        <li>Интеграция кастомного кода</li>
+                        <li>Адаптация под все устройства</li>
+                    </ul>
+                </div>
+                <div class="service-card" style="border-color: var(--accent);">
+                    <h3>Сайт под ключ</h3>
+                    <div class="service-price">от $550</div>
+                    <ul>
+                        <li>Анализ и структура (UX)</li>
+                        <li>Уникальный дизайн интерфейса</li>
+                        <li>Frontend-разработка / Tilda</li>
+                        <li>Подключение домена и сервисов</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding fade-up faq">
+            <h2 style="text-align: center;">Частые вопросы</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Как происходит оплата? <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Работа делится на этапы. Обычно это предоплата 50% перед началом работы над дизайном, и оставшиеся 50% после утверждения макетов перед версткой или сдачей готового проекта.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Сколько времени занимает разработка? <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Всё зависит от сложности задачи. Лендинг в среднем занимает от 7 до 14 дней. Многостраничный корпоративный сайт — от 3 до 5 недель с учетом всех согласований.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Смогу ли я сам редактировать сайт? <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    Да. Если сайт собирается на Tilda, я записываю подробную видеоинструкцию о том, как менять тексты, картинки и добавлять новые блоки самостоятельно без знания кода.
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section fade-up">
+            <div class="contact-frame">
+                <h2>Готовы обсудить проект?</h2>
+                <p style="color: var(--text-muted);">Напишите мне на почту или в любой удобный мессенджер</p>
+
+                <a href="mailto:faev98@gmail.com" class="contact-email">faev98@gmail.com</a>
+
+                <div class="social-links">
+                    <a href="https://t.me/iwebdsgn" target="_blank" class="btn btn-secondary btn-sm">Telegram</a>
+                    <a href="https://wa.me/998507590368" target="_blank" class="btn btn-secondary btn-sm">WhatsApp</a>
+                    <a href="https://www.instagram.com/dsgn.faev/" target="_blank" class="btn btn-secondary btn-sm">Instagram</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© 2026 Иван Фаев. Все права защищены.</div>
+                <div>Дизайн и код созданы с любовью к деталям.</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно Квиза -->
+    <div class="modal-overlay" id="quizOverlay">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeQuiz()">&times;</button>
+
+            <div id="quizFormContainer">
+                <h2 style="margin-bottom: 10px; font-size: 2rem;">Обсудить проект</h2>
+                <p style="color: var(--text-muted);">Ответьте на пару вопросов, чтобы я мог сориентировать вас по срокам и стоимости.</p>
+
+                <form class="quiz-form" id="contactForm">
+                    <input type="text" id="userName" placeholder="Ваше имя" required>
+                    <input type="text" id="userContact" placeholder="Удобный мессенджер (Telegram / WhatsApp)" required>
+                    <textarea id="userTask" rows="3" placeholder="Кратко о задаче (какой сайт нужен?)" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none;" id="submitBtn">Отправить заявку</button>
+                </form>
+            </div>
+
+            <div id="quizSuccessContainer" style="display: none; text-align: center; padding: 40px 0;">
+                <h2 style="margin-bottom: 20px; font-size: 1.8rem; color: #00ff66;">Заявка отправлена!</h2>
+                <p style="color: var(--text-muted); font-size: 1.1rem;">Спасибо! Ваша заявка отправлена. Я скоро с вами свяжусь.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
