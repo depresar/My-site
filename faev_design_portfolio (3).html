@@ -1162,9 +1162,11 @@
             if (e.target === quizOverlay) closeQuiz();
         });
 
-        // Отправка данных в Telegram API
-        const BOT_TOKEN = '8864042681:AAF9Q75FGtheSb2qQ0rbL4JuOZX6A5cvjBA';
-        const CHAT_ID = '5424733864';
+        // Отправка заявки в Telegram.
+        // Токен бота в коде сайта хранить нельзя — его видит любой посетитель.
+        // Заявка уходит через посредника (Cloudflare Worker), токен хранится в его настройках.
+        // Вписать сюда ссылку на воркер, например 'https://имя-воркера.faev98.workers.dev/'.
+        const FORM_ENDPOINT = '';
 
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
@@ -1180,14 +1182,13 @@
             const message = `🔥 Новая заявка с сайта:\n\n👤 Имя: ${name}\n💬 Связь: ${contact}\n📋 Задача: ${task}`;
             
             try {
-                await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+                if (!FORM_ENDPOINT) throw new Error('FORM_ENDPOINT не задан');
+                const res = await fetch(FORM_ENDPOINT, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        chat_id: CHAT_ID,
-                        text: message
-                    })
+                    body: JSON.stringify({ name, contact, task, text: message })
                 });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
                 
                 // Показываем сообщение об успехе
                 quizFormContainer.style.display = 'none';
